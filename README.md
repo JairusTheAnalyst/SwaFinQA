@@ -2,7 +2,7 @@
 
 A small, **draft** set of everyday financial questions in English, Swahili and Swahili-English code-switched form, with reference points, for evaluating language models on financial-inclusion topics in Kenya.
 
-> Built with AI assistance (Claude). Author: Jairus Otana Mulongo.
+>  Author: Jairus Otana Mulongo.
 
 ## Status: language-reviewed seed set
 
