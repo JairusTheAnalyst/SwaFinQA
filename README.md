@@ -4,11 +4,11 @@ A small, **draft** set of everyday financial questions in English, Swahili and S
 
 > Built with AI assistance (Claude). Author: Jairus Otana Mulongo.
 
-## Status: unreviewed draft
+## Status: language-reviewed seed set
 
 - 8 concepts x 3 language variants = **24 questions** in `data/seed_questions.jsonl`.
-- The questions and the Swahili wording were **drafted with AI assistance and have NOT yet been reviewed by Swahili speakers or financial-sector practitioners**. Every row has `status: draft_unreviewed`.
-- Reference points are general consumer-safety points (never share a PIN, check the lender is licensed, read the total cost). They contain no provider-specific fees or rules, which change over time, and they have not been checked against provider or regulator documents yet.
+- The questions and Swahili wording were first drafted with AI assistance. The author reports that **5 Swahili speakers have since reviewed and approved the wording**. Their names are withheld until they consent to be credited. Rows are marked `status: reviewed_language_only`.
+- **What the review did not cover:** no inter-rater agreement was recorded, no financial-sector practitioner has checked the reference points, and the reference points have not been compared against provider or regulator documents. They are general consumer-safety points with no provider-specific fees or rules, which change over time.
 - This is a seed for a larger, community-reviewed set. It is not a benchmark and no model results are reported.
 
 ## Format
@@ -24,7 +24,7 @@ pytest
 
 ## Planned next steps
 
-1. Review of every item by at least two Swahili speakers, one with financial-sector knowledge; record agreement.
+1. Add review by at least one financial-sector practitioner and record rater agreement (language review by 5 Swahili speakers is done).
 2. Check reference points against public provider and regulator material and record the sources.
 3. Grow the set to about 500 questions and evaluate models with confidence intervals, for example with [LLM-Eval-Harness](https://github.com/JairusTheAnalyst/LLM-Eval-Harness).
 
